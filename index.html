@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ticket Booking System</title>
+    <link rel="icon" type="image/x-icon" href="\images.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Ticket Booking System</h2>
+
+    <form id="bookingForm">
+        <label>Name:</label><br>
+        <input type="text" id="name"><br>
+
+        <label>Date:</label><br>
+        <input type="date" id="date"><br>
+
+        <label>Number of Tickets:</label><br>
+        <input type="number" id="tickets"><br>
+
+        <button type="submit">Book Ticket</button>
+    </form>
+
+    <h3 id="result"></h3>
+    <div id="dashboard" style="margin-bottom: 15px;">
+        <p>Total Bookings: <span id="totalBookings">0</span></p>
+        <p>Total Tickets: <span id="totalTickets">0</span></p>
+    </div>
+    <div class="button-group">
+        <button id="toggleListBtn">Show Bookings</button>
+        <button onclick="printBookings()">Print Bookings</button>
+    </div>
+    <h3>All Bookings</h3>
+    <ul id="bookingList" style="display: none;"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

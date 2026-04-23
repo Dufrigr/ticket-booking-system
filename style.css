@@ -1,0 +1,120 @@
+/* Responsive for small screens */
+@media screen and (max-width: 400px) {
+    .container {
+        width: 90%; /* container takes most of the screen */
+        padding: 20px;
+    }
+
+    input, button {
+        font-size: 16px; /* slightly bigger for easy tapping */
+    }
+
+    #bookingList li {
+        flex-direction: column; /* stack text & buttons */
+        align-items: flex-start;
+    }
+
+    #bookingList li button {
+        margin-top: 5px;
+        margin-left: 0;
+    }
+}
+/* Page background gradient */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5); /* soft gradient */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Container card style */
+.container {
+    background: rgba(255, 255, 255, 0.95); /* slightly transparent white */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 380px;
+    max-height: 80vh;
+    overflow-y: auto;
+    transition: all 0.3s ease;
+}
+
+/* Form elements */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.button-group{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.button-group button{
+    flex: 1;
+}
+
+/* Booking list */
+#bookingList {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 10px;
+    max-height: 200px;
+    overflow-y: auto; /* scroll if many bookings */
+    transition: all 0.3s ease;
+}
+
+/* List items with spacing */
+#bookingList li {
+    padding: 8px 10px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+    background: #f9f9f9;
+    margin-bottom: 5px;
+    transition: 0.2s;
+}
+
+#bookingList li:hover {
+    background: #e6f0ff;
+}
+
+/* Edit/Delete buttons inside list */
+#bookingList button {
+    width: auto;
+    padding: 4px 8px;
+    margin-left: 5px;
+}
